@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kenytech Systems | Elevating Brand Visuals And Design Solutions</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+/* Base & Reset */
+* { margin:0; padding:0; box-sizing:border-box; font-family: 'Inter', Arial, sans-serif; }
+:root{
+  --primary:#0A2540;
+  --secondary:#1E3A8A;
+  --accent:#22C55E;
+  --bg-main:#F8FAFC;
+  --text-dark:#0F172A;
+  --gradient:linear-gradient(135deg,#0A2540,#1E3A8A);
+  --light-gray:#ffffff;
+  --medium-gray:#e2e8f0;
+}
+body { background:var(--bg-main); color:var(--text-dark); line-height:1.6; }
+section { padding:70px 8%; }
+h2 { color:var(--primary); margin-bottom:25px; }
+p { line-height:1.6; }
+a { text-decoration:none; transition:0.3s; }
+
+/* Navbar */
+header.navbar {
+  background:#fff; padding:18px 8%; display:flex; justify-content:space-between; align-items:center;
+  box-shadow:0 2px 10px rgba(0,0,0,.05); position:fixed; width:100%; top:0; z-index:1000;
+}
+.navbar a { margin-left:22px; color:var(--text-dark); font-weight:500; }
+.navbar a:hover { color:var(--secondary); }
+.logo img{ height:50px; }
+
+/* Hero */
+.hero {
+  background:var(--gradient);
+  color:white;
+  text-align:center;
+  padding:120px 8% 80px;
+  position:relative;
+}
+.hero h1{ font-size:42px; margin-bottom:20px; }
+.cta-btn {
+  display:inline-block; margin-top:20px; padding:15px 30px;
+  background:var(--accent); color:white; border-radius:8px; font-weight:bold;
+  transition:0.3s; text-decoration:none;
+}
+.cta-btn:hover { transform:translateY(-3px); box-shadow:0 5px 15px rgba(0,0,0,0.2); }
+
+/* Grid System & Cards */
+.grid { display:grid; gap:25px; margin-top:35px; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); }
+.card {
+  background:white; padding:28px; border-radius:14px; box-shadow:0 10px 25px rgba(0,0,0,.05);
+  text-align:center; transition:transform 0.3s, box-shadow 0.3s;
+}
+.card:hover { transform:translateY(-5px); box-shadow:0 15px 30px rgba(0,0,0,.1); }
+.card i { font-size:36px; margin-bottom:15px; color:var(--secondary); }
+.card img { max-width:100%; border-radius:12px; margin-bottom:15px; }
+
+/* Fade-in Animations */
+@keyframes fadeIn { from{opacity:0; transform:translateY(20px);} to{opacity:1; transform:translateY(0);} }
+.fade-in { opacity:0; animation:fadeIn 0.8s ease-out forwards; }
+.delay-1 { animation-delay:0.2s; }
+.delay-2 { animation-delay:0.4s; }
+.delay-3 { animation-delay:0.6s; }
+
+/* CEO Message */
+.ceo-message .card { text-align:left; }
+
+/* Comparison Section */
+.comparison { background:var(--gradient); color:white; padding:70px 8%; }
+.comparison .card { background:rgba(255,255,255,0.08); color:white !important; }
+
+.comparison .card i { color:white; }
+
+
+/* FAQ */
+.faq-item{ background:white; padding:20px; border-radius:10px; margin-top:15px; border-left:4px solid var(--secondary); }
+
+/* Contact */
+.contact{text-align:center;}
+.contact p{margin-bottom:10px;}
+.contact i{margin-right:8px;}
+
+/* Footer */
+.footer{background:var(--primary); color:white; text-align:center; padding:25px;}
+
+/* Floating Contact Buttons */
+.contact-float{
+  position:fixed; right:20px; bottom:20px; display:flex; flex-direction:column; gap:12px; z-index:999;
+}
+.contact-float a{
+  width:55px; height:55px; border-radius:50%; display:flex; align-items:center; justify-content:center;
+  color:white; font-size:22px; text-decoration:none; box-shadow:0 8px 20px rgba(0,0,0,.2);
+}
+.call-btn{background:var(--secondary);}
+.whatsapp-btn{background:#25D366;}
+.email-btn{background:var(--accent);}
+
+/* Responsive */
+@media(max-width:768px){
+  .navbar{ flex-direction:column; align-items:flex-start; }
+  .navbar a{ margin:10px 0 0 0; }
+}
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+ 
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#ceo">CEO Message</a>
+    <a href="#why">Why Clients Choose Us</a>
+    <a href="#process">Design Process</a>
+    <a href="#social">Social Infographics</a>
+    <a href="#services">Services</a>
+    <a href="#portfolio">Portfolio</a>
+    <a href="#comparison">Comparison</a>
+    <a href="#blog">Blog</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <h1 class="fade-in">Elevating Brand Visuals And Design Solutions</h1>
+  <a href="#contact" class="cta-btn fade-in delay-1">Get Started</a>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+<h2>About Us</h2>
+<p class="fade-in">Kenytech Systems is a modern creative design agency focused on delivering high-quality visual design and branding solutions. We specialize in transforming ideas into compelling designs that communicate clearly, attract attention, and create lasting brand impressions.</p>
+<p class="fade-in delay-1">Our expertise covers marketing design, branding materials, and corporate visual assets for both digital and print platforms. From social media graphics and promotional materials to company profiles and business presentations, we ensure every design reflects professionalism, creativity, and strategic thinking.</p>
+<p class="fade-in delay-2">Our workflow emphasizes fast turnaround times, attention to detail, and delivering professional ready-to-use files. We are committed to building long-term relationships with our clients by providing reliable support, consistent quality, and design solutions that help brands communicate with confidence.</p>
+<p class="fade-in delay-3">Our mission is to craft compelling designs that captivate and convert. We value creativity, clarity, and customer satisfaction.</p>
+</section>
+
+<!-- CEO MESSAGE -->
+<section id="ceo" class="ceo-message">
+<h2>Message from Our CEO</h2>
+<div class="grid">
+  <div class="card fade-in">
+    <i class="fas fa-user-tie"></i>
+    <p>“Welcome to Kenytech Systems! Our mission is to elevate your brand through visually compelling and strategically designed solutions. Every project we take on is crafted with creativity, precision, and care, ensuring your message resonates and leaves a lasting impression. We value our clients as partners, and we are committed to helping your brand grow with confidence and style.”</p>
+    <p style="margin-top:15px;"><b>- Kenytech, CEO & Founder</b></p>
+  </div>
+</div>
+</section>
+
+<!-- Why Clients Choose Us -->
+<section id="why">
+<h2>Why Clients Choose Kenytech</h2>
+<div class="grid">
+  <div class="card fade-in"><i class="fas fa-bolt"></i><h3>Fast Turnaround</h3><p>We deliver high-quality designs quickly without compromising on creativity or detail.</p></div>
+  <div class="card fade-in delay-1"><i class="fas fa-lightbulb"></i><h3>Creative Solutions</h3><p>Unique, modern, and strategic design ideas tailored to your brand’s goals.</p></div>
+  <div class="card fade-in delay-2"><i class="fas fa-users"></i><h3>Client-Centered Approach</h3><p>We prioritize your vision, feedback, and satisfaction at every stage of the project.</p></div>
+  <div class="card fade-in"><i class="fas fa-certificate"></i><h3>Professional Quality</h3><p>Every design is polished, professional, and ready for digital or print use.</p></div>
+</div>
+</section>
+
+<!-- DESIGN PROCESS -->
+<section id="process">
+<h2>Our Design Process</h2>
+<div class="grid">
+  <div class="card fade-in"><i class="fas fa-search"></i><h3>1. Discovery</h3><p>We understand your goals, audience, and brand identity to ensure the right direction.</p></div>
+  <div class="card fade-in delay-1"><i class="fas fa-pencil-ruler"></i><h3>2. Conceptualization</h3><p>We develop creative concepts and visual directions aligned with your objectives.</p></div>
+  <div class="card fade-in delay-2"><i class="fas fa-paint-brush"></i><h3>3. Design</h3><p>We craft high-quality visuals, layouts, and branding materials based on approved concepts.</p></div>
+  <div class="card fade-in"><i class="fas fa-check-circle"></i><h3>4. Review & Delivery</h3><p>You review the designs, we make revisions, and deliver fully ready-to-use files.</p></div>
+</div>
+</section>
+
+<!-- SOCIAL INFOGRAPHICS -->
+<section id="social">
+<h2>Infographics & Social Insights</h2>
+<p>Visual content optimized for social media engagement across top platforms.</p>
+<div class="grid">
+  <div class="card fade-in"><i class="fab fa-instagram"></i><h3>Instagram</h3><p>Eye-catching visuals and infographics designed to maximize likes, shares, and story engagement.</p></div>
+  <div class="card fade-in delay-1"><i class="fab fa-facebook-f"></i><h3>Facebook</h3><p>Informative, shareable graphics that enhance page engagement and audience interaction.</p></div>
+  <div class="card fade-in delay-2"><i class="fab fa-linkedin-in"></i><h3>LinkedIn</h3><p>Professional infographics tailored for industry insights, company updates, and B2B content.</p></div>
+  <div class="card fade-in"><i class="fab fa-tiktok"></i><h3>TikTok</h3><p>Dynamic and visually engaging content designed for short-form video promotions and trends.</p></div>
+</div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+<h2>Our Design Services</h2>
+<div class="grid">
+<div class="card fade-in"><i class="fas fa-file-invoice"></i><h3>Flyers</h3><p>Eye-catching and clean flyers for events, marketing, and promotions.</p></div>
+<div class="card fade-in delay-1"><i class="fas fa-image"></i><h3>Posters</h3><p>Large format posters designed for maximum impact and visibility.</p></div>
+<div class="card fade-in delay-2"><i class="fas fa-flag"></i><h3>Banners</h3><p>Custom web or print banners tailored to your brand and message.</p></div>
+<div class="card fade-in"><i class="fab fa-instagram"></i><h3>Social Media Graphics</h3><p>High-engagement designs for Instagram, Facebook, LinkedIn, and more.</p></div>
+<div class="card fade-in delay-1"><i class="fas fa-building"></i><h3>Company Profiles</h3><p>Professional profiles to present your brand beautifully and credibly.</p></div>
+<div class="card fade-in delay-2"><i class="fas fa-briefcase"></i><h3>Portfolios</h3><p>Showcase your work and achievements with modern visual layouts.</p></div>
+<div class="card fade-in"><i class="fas fa-chart-line"></i><h3>PowerPoint Presentations</h3><p>Impactful slides designed to impress and communicate your message effectively.</p></div>
+<div class="card fade-in delay-1"><i class="fas fa-pencil-alt"></i><h3>Logo Design</h3><p>We craft unique, memorable logos that define your brand identity.</p></div>
+</div>
+</section>
+
+<!-- PORTFOLIO -->
+<section id="portfolio">
+<h2>Our Portfolio</h2>
+<p>Explore some of our latest projects across social media, print, and branding.</p>
+<div class="grid">
+<!-- Duplicate the cards like services grid -->
+<div class="card fade-in"><i class="fas fa-file-invoice"></i><h3>Flyers</h3><p>Creative event and marketing flyers for brands and events.</p></div>
+<div class="card fade-in delay-1"><i class="fas fa-image"></i><h3>Posters</h3><p>Large-format posters with bold visuals to capture attention.</p></div>
+<div class="card fade-in delay-2"><i class="fas fa-flag"></i><h3>Banners</h3><p>Custom banners for web, social media, and print campaigns.</p></div>
+<div class="card fade-in"><i class="fab fa-instagram"></i><h3>Social Media Graphics</h3><p>High-engagement graphics for Instagram, Facebook, LinkedIn, and TikTok.</p></div>
+<div class="card fade-in delay-1"><i class="fas fa-building"></i><h3>Company Profiles</h3><p>Professional designs for showcasing your brand identity.</p></div>
+<div class="card fade-in delay-2"><i class="fas fa-briefcase"></i><h3>Portfolios</h3><p>Modern visual layouts to showcase work and achievements.</p></div>
+<div class="card fade-in"><i class="fas fa-chart-line"></i><h3>PowerPoint Presentations</h3><p>Impactful slides for corporate meetings and client presentations.</p></div>
+<div class="card fade-in delay-1"><i class="fas fa-pencil-alt"></i><h3>Logo Designs</h3><p>Unique and memorable logos that define brand identity.</p></div>
+</div>
+</section>
+
+
+<!-- COMPARISON -->
+<section class="comparison">
+  <div class="container">
+    <div class="grid">
+      <div class="card" style="text-align:center;">
+       
+        <h3>Flyers vs Posters</h3>
+        <p>Flyers are compact and ideal for handouts, posters are larger and perfect for high visibility announcements.</p>
+      </div>
+      <div class="card" style="text-align:center;">
+       
+        <h3>Banners vs Social Graphics</h3>
+        <p>Banners work for headers and ads, while social graphics fit Instagram, Facebook, and LinkedIn for daily engagement.</p>
+      </div>
+      <div class="card" style="text-align:center;">
+        
+        <h3>Company Profiles vs Portfolios</h3>
+        <p>Company profiles highlight strengths, portfolios showcase creative work and achievements.</p>
+      </div>
+      <div class="card" style="text-align:center;">
+        
+        <h3>PowerPoint vs Print Design</h3>
+        <p>Presentations impress in meetings, print designs strengthen tangible marketing presence.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BLOG -->
+<section id="blog">
+<h2>Blog</h2>
+<div class="grid">
+<div class="card fade-in"><i class="fas fa-newspaper"></i><h3>Latest Design Trends</h3><p>Insights on emerging design trends in branding and marketing.</p></div>
+<div class="card fade-in delay-1"><i class="fas fa-newspaper"></i><h3>Social Media Tips</h3><p>How to create engaging graphics for your platforms.</p></div>
+</div>
+</section>
+
+
+<!-- FAQ -->
+<section id="faq">
+<h2>FAQs</h2>
+<div class="faq-item fade-in"><h3>Do you offer bulk design discounts?</h3><p>Yes, we provide discounted rates for bulk design projects.</p></div>
+<div class="faq-item fade-in delay-1"><h3>Can you create social media content?</h3><p>Absolutely! We design for all major platforms with engagement in mind.</p></div>
+<div class="faq-item fade-in delay-1"><h3>What types of design files do you provide?</h3><p>PNG, JPG, PDF, and editable source files  depending on your needs</p></div>
+<div class="faq-item fade-in delay-1"><h3>How long does a design project take?</h3><p>Turnaround typically ranges from 1 to 3 days based on project complexity and feedback</p></div>
+<div class="faq-item fade-in delay-1"><h3>Do you offer revisions?</h3><p>Yes! We offer 2-3 free revisions per project</p></div>
+<div class="faq-item fade-in delay-1"><h3>Can you create designs for printing?</h3><p>Absolutely. We deliver print-ready designs with proper resolution and color profiles.</p></div>
+</div>
+
+</section>
+
+<!-- FLOATING CONTACT BUTTONS -->
+<div class="contact-float">
+  <a href="tel:+254708634077" class="call-btn"><i class="fas fa-phone"></i></a>
+  <a href="https://wa.me/254708634077" class="whatsapp-btn"><i class="fab fa-whatsapp"></i></a>
+  <a href="mailto:info@kenytechsystems.co.ke" class="email-btn"><i class="fas fa-envelope"></i></a>
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <p>&copy; 2025 Kenytech Systems. All rights reserved.</p>
+  <p>
+    <a href="https://www.facebook.com/kenytechsystems" target="_blank" style="color:white; margin:0 8px;"><i class="fab fa-facebook-f"></i></a>
+    <a href="https://www.instagram.com/kenytechsystems" target="_blank" style="color:white; margin:0 8px;"><i class="fab fa-instagram"></i></a>
+    <a href="https://www.linkedin.com/company/kenytechsystems" target="_blank" style="color:white; margin:0 8px;"><i class="fab fa-linkedin-in"></i></a>
+    <a href="https://www.tiktok.com/@kenytechsystems" target="_blank" style="color:white; margin:0 8px;"><i class="fab fa-tiktok"></i></a>
+  </p>
+</footer>
+
+<!-- OPTIONAL: Smooth Scroll & Basic Animation Trigger -->
+<script>
+document.addEventListener('DOMContentLoaded', function(){
+  const faders = document.querySelectorAll('.fade-in');
+  const options = { threshold: 0.2, rootMargin: "0px 0px -50px 0px" };
+
+  const appearOnScroll = new IntersectionObserver(function(entries, observer){
+    entries.forEach(entry=>{
+      if(entry.isIntersecting){ entry.target.style.opacity = 1; entry.target.style.transform = 'translateY(0)'; observer.unobserve(entry.target); }
+    });
+  }, options);
+
+  faders.forEach(fader => appearOnScroll.observe(fader));
+});
+</script>
+</body>
+</html>
